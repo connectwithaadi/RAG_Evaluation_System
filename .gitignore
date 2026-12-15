@@ -1,0 +1,31 @@
+
+# Environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+
+# DeepEval
+.deepeval/
+
+# Vector databases and indexes
+chroma_store/
+vector_store/
+.faiss/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
